@@ -1,52 +1,4 @@
 {
-  "1GKENNKS0TJ314348": {
-    "vin": "1GKENNKS0TJ314348",
-    "url": "https://www.markchristopher.com/inventory/used-2026-gmc-acadia-elevation-all-wheel-drive-suv-1gkennks0tj314348/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Acadia Elevation All Wheel Drive Suv",
-    "trim": "1GKENNKS0TJ314348"
-  },
-  "1GTPHDED8TZ182475": {
-    "vin": "1GTPHDED8TZ182475",
-    "url": "https://www.markchristopher.com/inventory/used-2026-gmc-sierra-1500-slt-rear-wheel-drive-crew-cab-1gtphded8tz182475/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Slt Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHDED8TZ182475"
-  },
-  "1GC1KPEY7TF252285": {
-    "vin": "1GC1KPEY7TF252285",
-    "url": "https://www.markchristopher.com/inventory/used-2026-chevrolet-silverado-2500-hd-ltz-four-wheel-drive-crew-cab-1gc1kpey7tf252285/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 2500 Hd Ltz Four Wheel Drive Crew Cab",
-    "trim": "1GC1KPEY7TF252285"
-  },
-  "1GNEVGKS3TJ270585": {
-    "vin": "1GNEVGKS3TJ270585",
-    "url": "https://www.markchristopher.com/inventory/used-2026-chevrolet-traverse-lt-all-wheel-drive-suv-1gnevgks3tj270585/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Traverse Lt All Wheel Drive Suv",
-    "trim": "1GNEVGKS3TJ270585"
-  },
-  "WP0AA2A79JL115026": {
-    "vin": "WP0AA2A79JL115026",
-    "url": "https://www.markchristopher.com/inventory/used-2018-porsche-panamera-4dr-hb-rwd-rear-wheel-drive-sedan-4-dr-wp0aa2a79jl115026/",
-    "year": "2018",
-    "make": "Porsche",
-    "model": "Panamera 4dr Hb Rwd Rear Wheel Drive Sedan 4 Dr",
-    "trim": "WP0AA2A79JL115026"
-  },
-  "KL79MPSL5PB140052": {
-    "vin": "KL79MPSL5PB140052",
-    "url": "https://www.markchristopher.com/inventory/used-2023-chevrolet-trailblazer-lt-front-wheel-drive-suv-kl79mpsl5pb140052/",
-    "year": "2023",
-    "make": "Chevrolet",
-    "model": "Trailblazer Lt Front Wheel Drive Suv",
-    "trim": "KL79MPSL5PB140052"
-  },
   "1GTPHDEDXSZ261452": {
     "vin": "1GTPHDEDXSZ261452",
     "url": "https://www.markchristopher.com/inventory/used-2025-gmc-sierra-1500-slt-rear-wheel-drive-crew-cab-1gtphdedxsz261452/",
@@ -55,69 +7,21 @@
     "model": "Sierra 1500 Slt Rear Wheel Drive Crew Cab",
     "trim": "1GTPHDEDXSZ261452"
   },
-  "3GNKDARM9TS190166": {
-    "vin": "3GNKDARM9TS190166",
-    "url": "https://www.markchristopher.com/inventory/used-2026-chevrolet-blazer-ev-lt-front-wheel-drive-suv-3gnkdarm9ts190166/",
+  "5YJ3E1EA0KF308392": {
+    "vin": "5YJ3E1EA0KF308392",
+    "url": "https://www.markchristopher.com/inventory/used-2019-tesla-model-3-mid-range-rear-wheel-drive-sedan-4-dr-5yj3e1ea0kf308392/",
+    "year": "2019",
+    "make": "Tesla",
+    "model": "Model 3 Mid Range Rear Wheel Drive Sedan 4 Dr",
+    "trim": "5YJ3E1EA0KF308392"
+  },
+  "1GKENKKSXTJ345850": {
+    "vin": "1GKENKKSXTJ345850",
+    "url": "https://www.markchristopher.com/inventory/used-2026-gmc-acadia-elevation-front-wheel-drive-suv-1gkenkksxtj345850/",
     "year": "2026",
-    "make": "Chevrolet",
-    "model": "Blazer Ev Lt Front Wheel Drive Suv",
-    "trim": "3GNKDARM9TS190166"
-  },
-  "3GCUKEED7TG240912": {
-    "vin": "3GCUKEED7TG240912",
-    "url": "https://www.markchristopher.com/inventory/used-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-3gcukeed7tg240912/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
-    "trim": "3GCUKEED7TG240912"
-  },
-  "1GT40BDD1SU120606": {
-    "vin": "1GT40BDD1SU120606",
-    "url": "https://www.markchristopher.com/inventory/used-2025-gmc-hummer-ev-pickup-2x-four-wheel-drive-crew-cab-1gt40bdd1su120606/",
-    "year": "2025",
-    "make": "Gmc",
-    "model": "Hummer Ev Pickup 2x Four Wheel Drive Crew Cab",
-    "trim": "1GT40BDD1SU120606"
-  },
-  "1GKENKRS3SJ302665": {
-    "vin": "1GKENKRS3SJ302665",
-    "url": "https://www.markchristopher.com/inventory/used-2025-gmc-acadia-elevation-front-wheel-drive-suv-1gkenkrs3sj302665/",
-    "year": "2025",
     "make": "Gmc",
     "model": "Acadia Elevation Front Wheel Drive Suv",
-    "trim": "1GKENKRS3SJ302665"
-  },
-  "1GCPTDEKXT1114321": {
-    "vin": "1GCPTDEKXT1114321",
-    "url": "https://www.markchristopher.com/inventory/used-2026-chevrolet-colorado-z71-four-wheel-drive-crew-cab-1gcptdekxt1114321/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Colorado Z71 Four Wheel Drive Crew Cab",
-    "trim": "1GCPTDEKXT1114321"
-  },
-  "1GKS2GKD8TR313670": {
-    "vin": "1GKS2GKD8TR313670",
-    "url": "https://www.markchristopher.com/inventory/used-2026-gmc-yukon-xl-elevation-four-wheel-drive-suv-1gks2gkd8tr313670/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Yukon Xl Elevation Four Wheel Drive Suv",
-    "trim": "1GKS2GKD8TR313670"
-  },
-  "1GKS1GKD1TR353074": {
-    "vin": "1GKS1GKD1TR353074",
-    "url": "https://www.markchristopher.com/inventory/used-2026-gmc-yukon-xl-elevation-rear-wheel-drive-suv-1gks1gkd1tr353074/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Yukon Xl Elevation Rear Wheel Drive Suv",
-    "trim": "1GKS1GKD1TR353074"
-  },
-  "1GKS1BKD9TR353147": {
-    "vin": "1GKS1BKD9TR353147",
-    "url": "https://www.markchristopher.com/inventory/used-2026-gmc-yukon-elevation-rear-wheel-drive-suv-1gks1bkd9tr353147/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Yukon Elevation Rear Wheel Drive Suv",
-    "trim": "1GKS1BKD9TR353147"
+    "trim": "1GKENKKSXTJ345850"
   },
   "3GNAXHEG7SL202206": {
     "vin": "3GNAXHEG7SL202206",
@@ -127,21 +31,21 @@
     "model": "Equinox Lt Front Wheel Drive Suv",
     "trim": "3GNAXHEG7SL202206"
   },
-  "1GYC3NML4TZ713371": {
-    "vin": "1GYC3NML4TZ713371",
-    "url": "https://www.markchristopher.com/inventory/used-2026-cadillac-vistiq-sport-all-wheel-drive-suv-1gyc3nml4tz713371/",
-    "year": "2026",
-    "make": "Cadillac",
-    "model": "Vistiq Sport All Wheel Drive Suv",
-    "trim": "1GYC3NML4TZ713371"
-  },
-  "1GKS1DRL5SR167659": {
-    "vin": "1GKS1DRL5SR167659",
-    "url": "https://www.markchristopher.com/inventory/used-2025-gmc-yukon-denali-rear-wheel-drive-suv-1gks1drl5sr167659/",
+  "1GNS5SRD5SR279995": {
+    "vin": "1GNS5SRD5SR279995",
+    "url": "https://www.markchristopher.com/inventory/used-2025-chevrolet-tahoe-premier-rear-wheel-drive-suv-1gns5srd5sr279995/",
     "year": "2025",
+    "make": "Chevrolet",
+    "model": "Tahoe Premier Rear Wheel Drive Suv",
+    "trim": "1GNS5SRD5SR279995"
+  },
+  "1GTPHDED8TZ182475": {
+    "vin": "1GTPHDED8TZ182475",
+    "url": "https://www.markchristopher.com/inventory/used-2026-gmc-sierra-1500-slt-rear-wheel-drive-crew-cab-1gtphded8tz182475/",
+    "year": "2026",
     "make": "Gmc",
-    "model": "Yukon Denali Rear Wheel Drive Suv",
-    "trim": "1GKS1DRL5SR167659"
+    "model": "Sierra 1500 Slt Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHDED8TZ182475"
   },
   "1C4RJFAG8NC149698": {
     "vin": "1C4RJFAG8NC149698",
@@ -151,101 +55,133 @@
     "model": "Grand Cherokee Wk Laredo X 4 Wheel Drive Suv",
     "trim": "1C4RJFAG8NC149698"
   },
-  "1C6RREJT5NN269535": {
-    "vin": "1C6RREJT5NN269535",
-    "url": "https://www.markchristopher.com/inventory/used-2022-ram-1500-laramie-crew-cab-4x2-57-box-rear-wheel-drive-crew-cab-1c6rrejt5nn269535/",
-    "year": "2022",
-    "make": "Ram",
-    "model": "1500 Laramie Crew Cab 4x2 57 Box Rear Wheel Drive Crew Cab",
-    "trim": "1C6RREJT5NN269535"
+  "1GCPWCED6KZ172994": {
+    "vin": "1GCPWCED6KZ172994",
+    "url": "https://www.markchristopher.com/inventory/used-2019-chevrolet-silverado-1500-lt-rear-wheel-drive-crew-cab-1gcpwced6kz172994/",
+    "year": "2019",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Rear Wheel Drive Crew Cab",
+    "trim": "1GCPWCED6KZ172994"
   },
-  "3GTUUCE87TG436494": {
-    "vin": "3GTUUCE87TG436494",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-3gtuuce87tg436494/",
+  "1GCPTDEKXT1114321": {
+    "vin": "1GCPTDEKXT1114321",
+    "url": "https://www.markchristopher.com/inventory/used-2026-chevrolet-colorado-z71-four-wheel-drive-crew-cab-1gcptdekxt1114321/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Colorado Z71 Four Wheel Drive Crew Cab",
+    "trim": "1GCPTDEKXT1114321"
+  },
+  "1GCPACED4SZ128104": {
+    "vin": "1GCPACED4SZ128104",
+    "url": "https://www.markchristopher.com/inventory/used-2025-chevrolet-silverado-1500-lt-rear-wheel-drive-crew-cab-1gcpaced4sz128104/",
+    "year": "2025",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Rear Wheel Drive Crew Cab",
+    "trim": "1GCPACED4SZ128104"
+  },
+  "1GKS1BKD9TR353147": {
+    "vin": "1GKS1BKD9TR353147",
+    "url": "https://www.markchristopher.com/inventory/used-2026-gmc-yukon-elevation-rear-wheel-drive-suv-1gks1bkd9tr353147/",
     "year": "2026",
     "make": "Gmc",
-    "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
-    "trim": "3GTUUCE87TG436494"
+    "model": "Yukon Elevation Rear Wheel Drive Suv",
+    "trim": "1GKS1BKD9TR353147"
   },
-  "3GTUUCE89TG404713": {
-    "vin": "3GTUUCE89TG404713",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-3gtuuce89tg404713/",
+  "3GKALUEG1SL224946": {
+    "vin": "3GKALUEG1SL224946",
+    "url": "https://www.markchristopher.com/inventory/used-2025-gmc-terrain-elevation-all-wheel-drive-suv-3gkalueg1sl224946/",
+    "year": "2025",
+    "make": "Gmc",
+    "model": "Terrain Elevation All Wheel Drive Suv",
+    "trim": "3GKALUEG1SL224946"
+  },
+  "1GKS1GKD1TR353074": {
+    "vin": "1GKS1GKD1TR353074",
+    "url": "https://www.markchristopher.com/inventory/used-2026-gmc-yukon-xl-elevation-rear-wheel-drive-suv-1gks1gkd1tr353074/",
     "year": "2026",
     "make": "Gmc",
-    "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
-    "trim": "3GTUUCE89TG404713"
+    "model": "Yukon Xl Elevation Rear Wheel Drive Suv",
+    "trim": "1GKS1GKD1TR353074"
   },
-  "3GTUUGEL7TG344149": {
-    "vin": "3GTUUGEL7TG344149",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel7tg344149/",
+  "1GKENNKS0TJ314348": {
+    "vin": "1GKENNKS0TJ314348",
+    "url": "https://www.markchristopher.com/inventory/used-2026-gmc-acadia-elevation-all-wheel-drive-suv-1gkennks0tj314348/",
     "year": "2026",
     "make": "Gmc",
-    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "3GTUUGEL7TG344149"
+    "model": "Acadia Elevation All Wheel Drive Suv",
+    "trim": "1GKENNKS0TJ314348"
   },
-  "1GTPHCED5TZ560715": {
-    "vin": "1GTPHCED5TZ560715",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-rear-wheel-drive-crew-cab-1gtphced5tz560715/",
+  "1GKS2GKD8TR313670": {
+    "vin": "1GKS2GKD8TR313670",
+    "url": "https://www.markchristopher.com/inventory/used-2026-gmc-yukon-xl-elevation-four-wheel-drive-suv-1gks2gkd8tr313670/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Yukon Xl Elevation Four Wheel Drive Suv",
+    "trim": "1GKS2GKD8TR313670"
+  },
+  "WP0AA2A79JL115026": {
+    "vin": "WP0AA2A79JL115026",
+    "url": "https://www.markchristopher.com/inventory/used-2018-porsche-panamera-4dr-hb-rwd-rear-wheel-drive-sedan-4-dr-wp0aa2a79jl115026/",
+    "year": "2018",
+    "make": "Porsche",
+    "model": "Panamera 4dr Hb Rwd Rear Wheel Drive Sedan 4 Dr",
+    "trim": "WP0AA2A79JL115026"
+  },
+  "1GKS1DRL5SR167659": {
+    "vin": "1GKS1DRL5SR167659",
+    "url": "https://www.markchristopher.com/inventory/used-2025-gmc-yukon-denali-rear-wheel-drive-suv-1gks1drl5sr167659/",
+    "year": "2025",
+    "make": "Gmc",
+    "model": "Yukon Denali Rear Wheel Drive Suv",
+    "trim": "1GKS1DRL5SR167659"
+  },
+  "1GC1KPEY7TF252285": {
+    "vin": "1GC1KPEY7TF252285",
+    "url": "https://www.markchristopher.com/inventory/used-2026-chevrolet-silverado-2500-hd-ltz-four-wheel-drive-crew-cab-1gc1kpey7tf252285/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 2500 Hd Ltz Four Wheel Drive Crew Cab",
+    "trim": "1GC1KPEY7TF252285"
+  },
+  "1GNS6SRD4SR259931": {
+    "vin": "1GNS6SRD4SR259931",
+    "url": "https://www.markchristopher.com/inventory/used-2025-chevrolet-tahoe-premier-four-wheel-drive-suv-1gns6srd4sr259931/",
+    "year": "2025",
+    "make": "Chevrolet",
+    "model": "Tahoe Premier Four Wheel Drive Suv",
+    "trim": "1GNS6SRD4SR259931"
+  },
+  "1GYC3NML4TZ713371": {
+    "vin": "1GYC3NML4TZ713371",
+    "url": "https://www.markchristopher.com/inventory/used-2026-cadillac-vistiq-sport-all-wheel-drive-suv-1gyc3nml4tz713371/",
+    "year": "2026",
+    "make": "Cadillac",
+    "model": "Vistiq Sport All Wheel Drive Suv",
+    "trim": "1GYC3NML4TZ713371"
+  },
+  "1GTPHCED3TZ498845": {
+    "vin": "1GTPHCED3TZ498845",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-rear-wheel-drive-crew-cab-1gtphced3tz498845/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Elevation Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHCED5TZ560715"
+    "trim": "1GTPHCED3TZ498845"
   },
-  "1GTPUJEK3TZ459803": {
-    "vin": "1GTPUJEK3TZ459803",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtpujek3tz459803/",
+  "3GTUUCE89TG378923": {
+    "vin": "3GTUUCE89TG378923",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-3gtuuce89tg378923/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
-    "trim": "1GTPUJEK3TZ459803"
+    "trim": "3GTUUCE89TG378923"
   },
-  "3GTUUFELXTG330661": {
-    "vin": "3GTUUFELXTG330661",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4x-four-wheel-drive-crew-cab-3gtuufelxtg330661/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 At4x Four Wheel Drive Crew Cab",
-    "trim": "3GTUUFELXTG330661"
-  },
-  "1GTUUGEL1TZ532830": {
-    "vin": "1GTUUGEL1TZ532830",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel1tz532830/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "1GTUUGEL1TZ532830"
-  },
-  "1GTUUGELXTZ527979": {
-    "vin": "1GTUUGELXTZ527979",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugelxtz527979/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "1GTUUGELXTZ527979"
-  },
-  "3GTUUEEL5TG407513": {
-    "vin": "3GTUUEEL5TG407513",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4-four-wheel-drive-crew-cab-3gtuueel5tg407513/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 At4 Four Wheel Drive Crew Cab",
-    "trim": "3GTUUEEL5TG407513"
-  },
-  "1GTPUJEKXTZ456963": {
-    "vin": "1GTPUJEKXTZ456963",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtpujekxtz456963/",
+  "1GTUUCED5TZ559594": {
+    "vin": "1GTUUCED5TZ559594",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtuuced5tz559594/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
-    "trim": "1GTPUJEKXTZ456963"
-  },
-  "3GTUUGEL1TG374537": {
-    "vin": "3GTUUGEL1TG374537",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel1tg374537/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "3GTUUGEL1TG374537"
+    "trim": "1GTUUCED5TZ559594"
   },
   "3GTUUCE86TG436163": {
     "vin": "3GTUUCE86TG436163",
@@ -255,21 +191,69 @@
     "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
     "trim": "3GTUUCE86TG436163"
   },
-  "1GTUUHEL0TZ418226": {
-    "vin": "1GTUUHEL0TZ418226",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-ultimate-four-wheel-drive-crew-cab-1gtuuhel0tz418226/",
+  "1GTUUGELXTZ527979": {
+    "vin": "1GTUUGELXTZ527979",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugelxtz527979/",
     "year": "2026",
     "make": "Gmc",
-    "model": "Sierra 1500 Denali Ultimate Four Wheel Drive Crew Cab",
-    "trim": "1GTUUHEL0TZ418226"
+    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
+    "trim": "1GTUUGELXTZ527979"
   },
-  "1GTUUCED5TZ559594": {
-    "vin": "1GTUUCED5TZ559594",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtuuced5tz559594/",
+  "3GTUUGEL7TG344149": {
+    "vin": "3GTUUGEL7TG344149",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel7tg344149/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
+    "trim": "3GTUUGEL7TG344149"
+  },
+  "3GTUUCE85TG469591": {
+    "vin": "3GTUUCE85TG469591",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-3gtuuce85tg469591/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
-    "trim": "1GTUUCED5TZ559594"
+    "trim": "3GTUUCE85TG469591"
+  },
+  "1GTPHCED5TZ560715": {
+    "vin": "1GTPHCED5TZ560715",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-rear-wheel-drive-crew-cab-1gtphced5tz560715/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Elevation Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHCED5TZ560715"
+  },
+  "3GTUUGEL3TG376449": {
+    "vin": "3GTUUGEL3TG376449",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel3tg376449/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
+    "trim": "3GTUUGEL3TG376449"
+  },
+  "1GTUUGEL1TZ532830": {
+    "vin": "1GTUUGEL1TZ532830",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel1tz532830/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
+    "trim": "1GTUUGEL1TZ532830"
+  },
+  "1GTUUGEL6TZ531947": {
+    "vin": "1GTUUGEL6TZ531947",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel6tz531947/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
+    "trim": "1GTUUGEL6TZ531947"
+  },
+  "3GTUUCE88TG436374": {
+    "vin": "3GTUUCE88TG436374",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-3gtuuce88tg436374/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
+    "trim": "3GTUUCE88TG436374"
   },
   "1GTPUJEK6TZ457088": {
     "vin": "1GTPUJEK6TZ457088",
@@ -287,69 +271,53 @@
     "model": "Sierra 1500 Elevation Rear Wheel Drive Crew Cab",
     "trim": "1GTPHCED6TZ561047"
   },
-  "3GTUUCE85TG469591": {
-    "vin": "3GTUUCE85TG469591",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-3gtuuce85tg469591/",
+  "3GTUUFELXTG330661": {
+    "vin": "3GTUUFELXTG330661",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4x-four-wheel-drive-crew-cab-3gtuufelxtg330661/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 At4x Four Wheel Drive Crew Cab",
+    "trim": "3GTUUFELXTG330661"
+  },
+  "1GTUUHEL0TZ418226": {
+    "vin": "1GTUUHEL0TZ418226",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-ultimate-four-wheel-drive-crew-cab-1gtuuhel0tz418226/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Ultimate Four Wheel Drive Crew Cab",
+    "trim": "1GTUUHEL0TZ418226"
+  },
+  "1GTPUJEKXTZ456963": {
+    "vin": "1GTPUJEKXTZ456963",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtpujekxtz456963/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
-    "trim": "3GTUUCE85TG469591"
+    "trim": "1GTPUJEKXTZ456963"
   },
-  "1GTPHCED3TZ498845": {
-    "vin": "1GTPHCED3TZ498845",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-rear-wheel-drive-crew-cab-1gtphced3tz498845/",
+  "3GTUUEEL5TG407513": {
+    "vin": "3GTUUEEL5TG407513",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4-four-wheel-drive-crew-cab-3gtuueel5tg407513/",
     "year": "2026",
     "make": "Gmc",
-    "model": "Sierra 1500 Elevation Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHCED3TZ498845"
+    "model": "Sierra 1500 At4 Four Wheel Drive Crew Cab",
+    "trim": "3GTUUEEL5TG407513"
   },
-  "3GTUUGEL3TG376449": {
-    "vin": "3GTUUGEL3TG376449",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel3tg376449/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "3GTUUGEL3TG376449"
-  },
-  "1GTUUGEL6TZ531947": {
-    "vin": "1GTUUGEL6TZ531947",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel6tz531947/",
+  "3GTUUGEL1TG374537": {
+    "vin": "3GTUUGEL1TG374537",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel1tg374537/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "1GTUUGEL6TZ531947"
+    "trim": "3GTUUGEL1TG374537"
   },
-  "1GTUUGEL6TZ528238": {
-    "vin": "1GTUUGEL6TZ528238",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel6tz528238/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "1GTUUGEL6TZ528238"
-  },
-  "1GTUUCED0TZ561169": {
-    "vin": "1GTUUCED0TZ561169",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtuuced0tz561169/",
+  "1GTPUJEK3TZ459803": {
+    "vin": "1GTPUJEK3TZ459803",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtpujek3tz459803/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
-    "trim": "1GTUUCED0TZ561169"
-  },
-  "1GTPHCED8TZ560904": {
-    "vin": "1GTPHCED8TZ560904",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-rear-wheel-drive-crew-cab-1gtphced8tz560904/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Elevation Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHCED8TZ560904"
-  },
-  "1GTUUGEL0TZ528302": {
-    "vin": "1GTUUGEL0TZ528302",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel0tz528302/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "1GTUUGEL0TZ528302"
+    "trim": "1GTPUJEK3TZ459803"
   },
   "1GTUUGEL2TZ265567": {
     "vin": "1GTUUGEL2TZ265567",
@@ -359,21 +327,13 @@
     "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
     "trim": "1GTUUGEL2TZ265567"
   },
-  "3GTUUGEL3TG374457": {
-    "vin": "3GTUUGEL3TG374457",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel3tg374457/",
+  "3GTPUJEK3TG366487": {
+    "vin": "3GTPUJEK3TG366487",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-3gtpujek3tg366487/",
     "year": "2026",
     "make": "Gmc",
-    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "3GTUUGEL3TG374457"
-  },
-  "1GTUUGEL9TZ278509": {
-    "vin": "1GTUUGEL9TZ278509",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel9tz278509/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "1GTUUGEL9TZ278509"
+    "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
+    "trim": "3GTPUJEK3TG366487"
   },
   "1GTUUHEL6TZ418912": {
     "vin": "1GTUUHEL6TZ418912",
@@ -383,85 +343,13 @@
     "model": "Sierra 1500 Denali Ultimate Four Wheel Drive Crew Cab",
     "trim": "1GTUUHEL6TZ418912"
   },
-  "1GTUUGEL1TZ527823": {
-    "vin": "1GTUUGEL1TZ527823",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel1tz527823/",
+  "1GTUUGEL9TZ278509": {
+    "vin": "1GTUUGEL9TZ278509",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel9tz278509/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "1GTUUGEL1TZ527823"
-  },
-  "1GTPHCED8TZ560143": {
-    "vin": "1GTPHCED8TZ560143",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-rear-wheel-drive-crew-cab-1gtphced8tz560143/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Elevation Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHCED8TZ560143"
-  },
-  "1GC4KNEY9TF359047": {
-    "vin": "1GC4KNEY9TF359047",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney9tf359047/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
-    "trim": "1GC4KNEY9TF359047"
-  },
-  "3GCPADED5TG328349": {
-    "vin": "3GCPADED5TG328349",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-3gcpaded5tg328349/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "3GCPADED5TG328349"
-  },
-  "3GTUUGEL9TG475602": {
-    "vin": "3GTUUGEL9TG475602",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel9tg475602/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "3GTUUGEL9TG475602"
-  },
-  "1GCPADEDXTZ387574": {
-    "vin": "1GCPADEDXTZ387574",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-1gcpadedxtz387574/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "1GCPADEDXTZ387574"
-  },
-  "1GTPUJEK6TZ456829": {
-    "vin": "1GTPUJEK6TZ456829",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtpujek6tz456829/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
-    "trim": "1GTPUJEK6TZ456829"
-  },
-  "1GTPUJEK9TZ456792": {
-    "vin": "1GTPUJEK9TZ456792",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtpujek9tz456792/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
-    "trim": "1GTPUJEK9TZ456792"
-  },
-  "1GTPUJEK3TZ460207": {
-    "vin": "1GTPUJEK3TZ460207",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtpujek3tz460207/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
-    "trim": "1GTPUJEK3TZ460207"
-  },
-  "3GTUUEEL8TG378248": {
-    "vin": "3GTUUEEL8TG378248",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4-four-wheel-drive-crew-cab-3gtuueel8tg378248/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 At4 Four Wheel Drive Crew Cab",
-    "trim": "3GTUUEEL8TG378248"
+    "trim": "1GTUUGEL9TZ278509"
   },
   "3GCPADED2TG328406": {
     "vin": "3GCPADED2TG328406",
@@ -471,37 +359,109 @@
     "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
     "trim": "3GCPADED2TG328406"
   },
-  "3GTPUJEK3TG366487": {
-    "vin": "3GTPUJEK3TG366487",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-3gtpujek3tg366487/",
+  "3GTUUGEL3TG374457": {
+    "vin": "3GTUUGEL3TG374457",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel3tg374457/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
+    "trim": "3GTUUGEL3TG374457"
+  },
+  "3GTUUGEL9TG475602": {
+    "vin": "3GTUUGEL9TG475602",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel9tg475602/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
+    "trim": "3GTUUGEL9TG475602"
+  },
+  "1GTPHCED8TZ560904": {
+    "vin": "1GTPHCED8TZ560904",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-rear-wheel-drive-crew-cab-1gtphced8tz560904/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Elevation Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHCED8TZ560904"
+  },
+  "3GTUUEEL8TG378248": {
+    "vin": "3GTUUEEL8TG378248",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4-four-wheel-drive-crew-cab-3gtuueel8tg378248/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 At4 Four Wheel Drive Crew Cab",
+    "trim": "3GTUUEEL8TG378248"
+  },
+  "1GTPUJEK3TZ460207": {
+    "vin": "1GTPUJEK3TZ460207",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtpujek3tz460207/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
-    "trim": "3GTPUJEK3TG366487"
+    "trim": "1GTPUJEK3TZ460207"
   },
-  "1GCUKEED4TZ556610": {
-    "vin": "1GCUKEED4TZ556610",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-1gcukeed4tz556610/",
+  "1GTPHCED8TZ560143": {
+    "vin": "1GTPHCED8TZ560143",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-rear-wheel-drive-crew-cab-1gtphced8tz560143/",
     "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
-    "trim": "1GCUKEED4TZ556610"
+    "make": "Gmc",
+    "model": "Sierra 1500 Elevation Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHCED8TZ560143"
   },
-  "2GCPADED1T1253853": {
-    "vin": "2GCPADED1T1253853",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded1t1253853/",
+  "1GTPHGED5TZ559801": {
+    "vin": "1GTPHGED5TZ559801",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-rear-wheel-drive-crew-cab-1gtphged5tz559801/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHGED5TZ559801"
+  },
+  "2GCPADEDXT1200018": {
+    "vin": "2GCPADEDXT1200018",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpadedxt1200018/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADED1T1253853"
+    "trim": "2GCPADEDXT1200018"
   },
-  "2GCPADED7T1253243": {
-    "vin": "2GCPADED7T1253243",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded7t1253243/",
+  "1GTUUGEL6TZ528238": {
+    "vin": "1GTUUGEL6TZ528238",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel6tz528238/",
     "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADED7T1253243"
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
+    "trim": "1GTUUGEL6TZ528238"
+  },
+  "1GTUUGEL1TZ527823": {
+    "vin": "1GTUUGEL1TZ527823",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel1tz527823/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
+    "trim": "1GTUUGEL1TZ527823"
+  },
+  "1GTUUCED0TZ561169": {
+    "vin": "1GTUUCED0TZ561169",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtuuced0tz561169/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
+    "trim": "1GTUUCED0TZ561169"
+  },
+  "1GTUUGEL0TZ528302": {
+    "vin": "1GTUUGEL0TZ528302",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-1gtuugel0tz528302/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
+    "trim": "1GTUUGEL0TZ528302"
+  },
+  "1GTPUJEK6TZ456829": {
+    "vin": "1GTPUJEK6TZ456829",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtpujek6tz456829/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
+    "trim": "1GTPUJEK6TZ456829"
   },
   "1GT4UREY2TF279364": {
     "vin": "1GT4UREY2TF279364",
@@ -511,53 +471,13 @@
     "model": "Sierra 2500 Hd Denali Four Wheel Drive Crew Cab",
     "trim": "1GT4UREY2TF279364"
   },
-  "2GCPADED8T1199810": {
-    "vin": "2GCPADED8T1199810",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded8t1199810/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADED8T1199810"
-  },
-  "2GCPADED7T1254098": {
-    "vin": "2GCPADED7T1254098",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded7t1254098/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADED7T1254098"
-  },
-  "2GCPADED9T1253227": {
-    "vin": "2GCPADED9T1253227",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded9t1253227/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADED9T1253227"
-  },
-  "2GCPADED9T1253325": {
-    "vin": "2GCPADED9T1253325",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded9t1253325/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADED9T1253325"
-  },
-  "2GCPADED4T1199979": {
-    "vin": "2GCPADED4T1199979",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded4t1199979/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADED4T1199979"
-  },
-  "1GT4UREY1TF273880": {
-    "vin": "1GT4UREY1TF273880",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-four-wheel-drive-crew-cab-1gt4urey1tf273880/",
+  "1GTPUJEK9TZ456792": {
+    "vin": "1GTPUJEK9TZ456792",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-four-wheel-drive-crew-cab-1gtpujek9tz456792/",
     "year": "2026",
     "make": "Gmc",
-    "model": "Sierra 2500 Hd Denali Four Wheel Drive Crew Cab",
-    "trim": "1GT4UREY1TF273880"
+    "model": "Sierra 1500 Elevation Four Wheel Drive Crew Cab",
+    "trim": "1GTPUJEK9TZ456792"
   },
   "3GCUKCED6TG507641": {
     "vin": "3GCUKCED6TG507641",
@@ -567,13 +487,29 @@
     "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
     "trim": "3GCUKCED6TG507641"
   },
-  "2GCPADEDXT1200018": {
-    "vin": "2GCPADEDXT1200018",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpadedxt1200018/",
+  "1GC4KNEY7TF428379": {
+    "vin": "1GC4KNEY7TF428379",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney7tf428379/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
+    "trim": "1GC4KNEY7TF428379"
+  },
+  "2GCPADED8T1199810": {
+    "vin": "2GCPADED8T1199810",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded8t1199810/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADEDXT1200018"
+    "trim": "2GCPADED8T1199810"
+  },
+  "1GT4UREY1TF273880": {
+    "vin": "1GT4UREY1TF273880",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-four-wheel-drive-crew-cab-1gt4urey1tf273880/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd Denali Four Wheel Drive Crew Cab",
+    "trim": "1GT4UREY1TF273880"
   },
   "1GCUKDED7TZ530013": {
     "vin": "1GCUKDED7TZ530013",
@@ -591,13 +527,69 @@
     "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
     "trim": "2GCPADED2T1243977"
   },
-  "2GC4KNEYXT1214140": {
-    "vin": "2GC4KNEYXT1214140",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-2gc4kneyxt1214140/",
+  "1GC4KNEY1TF428751": {
+    "vin": "1GC4KNEY1TF428751",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney1tf428751/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
-    "trim": "2GC4KNEYXT1214140"
+    "trim": "1GC4KNEY1TF428751"
+  },
+  "2GCPADED9T1253325": {
+    "vin": "2GCPADED9T1253325",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded9t1253325/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "2GCPADED9T1253325"
+  },
+  "3GCUKCED6TG507638": {
+    "vin": "3GCUKCED6TG507638",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcukced6tg507638/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKCED6TG507638"
+  },
+  "2GCPADED4T1199979": {
+    "vin": "2GCPADED4T1199979",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded4t1199979/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "2GCPADED4T1199979"
+  },
+  "2GCPADEDXT1253303": {
+    "vin": "2GCPADEDXT1253303",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpadedxt1253303/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "2GCPADEDXT1253303"
+  },
+  "2GCPADED1T1253853": {
+    "vin": "2GCPADED1T1253853",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded1t1253853/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "2GCPADED1T1253853"
+  },
+  "1GCPADEDXTZ387574": {
+    "vin": "1GCPADEDXTZ387574",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-1gcpadedxtz387574/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "1GCPADEDXTZ387574"
+  },
+  "2GCPADED8T1243935": {
+    "vin": "2GCPADED8T1243935",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded8t1243935/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "2GCPADED8T1243935"
   },
   "1GT4UREY2TF309480": {
     "vin": "1GT4UREY2TF309480",
@@ -607,45 +599,69 @@
     "model": "Sierra 2500 Hd Denali Four Wheel Drive Crew Cab",
     "trim": "1GT4UREY2TF309480"
   },
-  "1GCUKDED4TZ530650": {
-    "vin": "1GCUKDED4TZ530650",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-four-wheel-drive-crew-cab-1gcukded4tz530650/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Lt Four Wheel Drive Crew Cab",
-    "trim": "1GCUKDED4TZ530650"
-  },
-  "1GCUKEED9TZ554271": {
-    "vin": "1GCUKEED9TZ554271",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-1gcukeed9tz554271/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
-    "trim": "1GCUKEED9TZ554271"
-  },
-  "1GC4KNEY4TF428324": {
-    "vin": "1GC4KNEY4TF428324",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney4tf428324/",
+  "2GC4KNEYXT1214140": {
+    "vin": "2GC4KNEYXT1214140",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-2gc4kneyxt1214140/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
-    "trim": "1GC4KNEY4TF428324"
+    "trim": "2GC4KNEYXT1214140"
   },
-  "3GCUKCED9TG505849": {
-    "vin": "3GCUKCED9TG505849",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcukced9tg505849/",
+  "2GCPADED7T1253243": {
+    "vin": "2GCPADED7T1253243",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded7t1253243/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "2GCPADED7T1253243"
+  },
+  "2GCPADED7T1254098": {
+    "vin": "2GCPADED7T1254098",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded7t1254098/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "2GCPADED7T1254098"
+  },
+  "3GCUKCED2TG509435": {
+    "vin": "3GCUKCED2TG509435",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcukced2tg509435/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKCED9TG505849"
+    "trim": "3GCUKCED2TG509435"
   },
-  "1GC4KNEY2TF428600": {
-    "vin": "1GC4KNEY2TF428600",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney2tf428600/",
+  "2GCPADED9T1253227": {
+    "vin": "2GCPADED9T1253227",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded9t1253227/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "2GCPADED9T1253227"
+  },
+  "2GCPADED8T1253946": {
+    "vin": "2GCPADED8T1253946",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded8t1253946/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "2GCPADED8T1253946"
+  },
+  "1GC4KNEY3TF354457": {
+    "vin": "1GC4KNEY3TF354457",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney3tf354457/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
-    "trim": "1GC4KNEY2TF428600"
+    "trim": "1GC4KNEY3TF354457"
+  },
+  "1GTPHAED7TZ513285": {
+    "vin": "1GTPHAED7TZ513285",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed7tz513285/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHAED7TZ513285"
   },
   "2GCPADEDXT1253589": {
     "vin": "2GCPADEDXT1253589",
@@ -663,93 +679,29 @@
     "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
     "trim": "2GCPADED2T1243932"
   },
-  "2GCPADED8T1253946": {
-    "vin": "2GCPADED8T1253946",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded8t1253946/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADED8T1253946"
-  },
-  "3GCUKFE82TG404091": {
-    "vin": "3GCUKFE82TG404091",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe82tg404091/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE82TG404091"
-  },
-  "3GCUKFE87TG408542": {
-    "vin": "3GCUKFE87TG408542",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe87tg408542/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE87TG408542"
-  },
-  "2GCPADED4T1253796": {
-    "vin": "2GCPADED4T1253796",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded4t1253796/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADED4T1253796"
-  },
-  "1GC4KNEY3TF354457": {
-    "vin": "1GC4KNEY3TF354457",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney3tf354457/",
+  "1GC4KNEY2TF428600": {
+    "vin": "1GC4KNEY2TF428600",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney2tf428600/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
-    "trim": "1GC4KNEY3TF354457"
+    "trim": "1GC4KNEY2TF428600"
   },
-  "1GC4KNEY9TF428738": {
-    "vin": "1GC4KNEY9TF428738",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney9tf428738/",
+  "3GCPADED5TG328349": {
+    "vin": "3GCPADED5TG328349",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-3gcpaded5tg328349/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "3GCPADED5TG328349"
+  },
+  "1GC4KNEY9TF359047": {
+    "vin": "1GC4KNEY9TF359047",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney9tf359047/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
-    "trim": "1GC4KNEY9TF428738"
-  },
-  "1GTPHAED4TZ500851": {
-    "vin": "1GTPHAED4TZ500851",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed4tz500851/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED4TZ500851"
-  },
-  "2GCPADED1T1200134": {
-    "vin": "2GCPADED1T1200134",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded1t1200134/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADED1T1200134"
-  },
-  "3GCUKCEDXTG508114": {
-    "vin": "3GCUKCEDXTG508114",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcukcedxtg508114/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKCEDXTG508114"
-  },
-  "3GCUKCED6TG444492": {
-    "vin": "3GCUKCED6TG444492",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcukced6tg444492/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKCED6TG444492"
-  },
-  "2GCPADEDXT1253303": {
-    "vin": "2GCPADEDXT1253303",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpadedxt1253303/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "2GCPADEDXT1253303"
+    "trim": "1GC4KNEY9TF359047"
   },
   "2GCPADED4T1253720": {
     "vin": "2GCPADED4T1253720",
@@ -759,53 +711,93 @@
     "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
     "trim": "2GCPADED4T1253720"
   },
-  "1GTPHAED1TZ501438": {
-    "vin": "1GTPHAED1TZ501438",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed1tz501438/",
+  "1GC4KNEY9TF428738": {
+    "vin": "1GC4KNEY9TF428738",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney9tf428738/",
     "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED1TZ501438"
+    "make": "Chevrolet",
+    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
+    "trim": "1GC4KNEY9TF428738"
   },
-  "3GCUKFE87TG408248": {
-    "vin": "3GCUKFE87TG408248",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe87tg408248/",
+  "1GCUKEED9TZ554271": {
+    "vin": "1GCUKEED9TZ554271",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-1gcukeed9tz554271/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
+    "trim": "1GCUKEED9TZ554271"
+  },
+  "3GCUKCED9TG505849": {
+    "vin": "3GCUKCED9TG505849",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcukced9tg505849/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKCED9TG505849"
+  },
+  "2GCPADED1T1200134": {
+    "vin": "2GCPADED1T1200134",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded1t1200134/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "2GCPADED1T1200134"
+  },
+  "1GCUKEED4TZ556610": {
+    "vin": "1GCUKEED4TZ556610",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-1gcukeed4tz556610/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
+    "trim": "1GCUKEED4TZ556610"
+  },
+  "1GCUKDED4TZ530650": {
+    "vin": "1GCUKDED4TZ530650",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-four-wheel-drive-crew-cab-1gcukded4tz530650/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Four Wheel Drive Crew Cab",
+    "trim": "1GCUKDED4TZ530650"
+  },
+  "3GCUKCEDXTG508114": {
+    "vin": "3GCUKCEDXTG508114",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcukcedxtg508114/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKCEDXTG508114"
+  },
+  "3GCUKFE8XTG403741": {
+    "vin": "3GCUKFE8XTG403741",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe8xtg403741/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE87TG408248"
+    "trim": "3GCUKFE8XTG403741"
   },
-  "1GTPHAED2TZ501061": {
-    "vin": "1GTPHAED2TZ501061",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed2tz501061/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED2TZ501061"
-  },
-  "3GCUKFE83TG387270": {
-    "vin": "3GCUKFE83TG387270",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe83tg387270/",
+  "3GCUKCED6TG444492": {
+    "vin": "3GCUKCED6TG444492",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcukced6tg444492/",
     "year": "2026",
     "make": "Chevrolet",
-    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE83TG387270"
+    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKCED6TG444492"
   },
-  "3GCUKFE80TG399473": {
-    "vin": "3GCUKFE80TG399473",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe80tg399473/",
+  "2GCPADED4T1253796": {
+    "vin": "2GCPADED4T1253796",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-2gcpaded4t1253796/",
     "year": "2026",
     "make": "Chevrolet",
-    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE80TG399473"
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "2GCPADED4T1253796"
   },
-  "3GCUKFE82TG404463": {
-    "vin": "3GCUKFE82TG404463",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe82tg404463/",
+  "1GC4KNEY4TF428324": {
+    "vin": "1GC4KNEY4TF428324",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney4tf428324/",
     "year": "2026",
     "make": "Chevrolet",
-    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE82TG404463"
+    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
+    "trim": "1GC4KNEY4TF428324"
   },
   "3GCUKFE85TG407910": {
     "vin": "3GCUKFE85TG407910",
@@ -815,29 +807,21 @@
     "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
     "trim": "3GCUKFE85TG407910"
   },
-  "3GCUKFE8XTG408244": {
-    "vin": "3GCUKFE8XTG408244",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe8xtg408244/",
+  "3GCUKFE86TG387666": {
+    "vin": "3GCUKFE86TG387666",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe86tg387666/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE8XTG408244"
+    "trim": "3GCUKFE86TG387666"
   },
-  "3GCUKFE83TG399337": {
-    "vin": "3GCUKFE83TG399337",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe83tg399337/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE83TG399337"
-  },
-  "1GTPHAED3TZ501053": {
-    "vin": "1GTPHAED3TZ501053",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed3tz501053/",
+  "1GTPHAED1TZ501438": {
+    "vin": "1GTPHAED1TZ501438",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed1tz501438/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED3TZ501053"
+    "trim": "1GTPHAED1TZ501438"
   },
   "1GTUUEE81TZ588749": {
     "vin": "1GTUUEE81TZ588749",
@@ -847,22 +831,6 @@
     "model": "Sierra 1500 At4 Four Wheel Drive Crew Cab",
     "trim": "1GTUUEE81TZ588749"
   },
-  "3GCUKFE86TG387666": {
-    "vin": "3GCUKFE86TG387666",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe86tg387666/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE86TG387666"
-  },
-  "1GTUUEE84TZ588762": {
-    "vin": "1GTUUEE84TZ588762",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4-four-wheel-drive-crew-cab-1gtuuee84tz588762/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 At4 Four Wheel Drive Crew Cab",
-    "trim": "1GTUUEE84TZ588762"
-  },
   "1GTUUEE87TZ588724": {
     "vin": "1GTUUEE87TZ588724",
     "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4-four-wheel-drive-crew-cab-1gtuuee87tz588724/",
@@ -871,37 +839,37 @@
     "model": "Sierra 1500 At4 Four Wheel Drive Crew Cab",
     "trim": "1GTUUEE87TZ588724"
   },
-  "1GTPHAED3TZ501165": {
-    "vin": "1GTPHAED3TZ501165",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed3tz501165/",
+  "3GCUKFE87TG408542": {
+    "vin": "3GCUKFE87TG408542",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe87tg408542/",
     "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED3TZ501165"
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKFE87TG408542"
   },
-  "1GTPHAED9TZ500991": {
-    "vin": "1GTPHAED9TZ500991",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed9tz500991/",
+  "1GTPHAED2TZ501061": {
+    "vin": "1GTPHAED2TZ501061",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed2tz501061/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED9TZ500991"
+    "trim": "1GTPHAED2TZ501061"
   },
-  "1GTPHAED9TZ513322": {
-    "vin": "1GTPHAED9TZ513322",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed9tz513322/",
+  "3GCUKFE82TG404463": {
+    "vin": "3GCUKFE82TG404463",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe82tg404463/",
     "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED9TZ513322"
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKFE82TG404463"
   },
-  "1GTPHAED7TZ513285": {
-    "vin": "1GTPHAED7TZ513285",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed7tz513285/",
+  "1GTPHAED3TZ501053": {
+    "vin": "1GTPHAED3TZ501053",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed3tz501053/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED7TZ513285"
+    "trim": "1GTPHAED3TZ501053"
   },
   "1GTPHAED3TZ513137": {
     "vin": "1GTPHAED3TZ513137",
@@ -911,69 +879,69 @@
     "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
     "trim": "1GTPHAED3TZ513137"
   },
-  "1GTPHAED6TZ500589": {
-    "vin": "1GTPHAED6TZ500589",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed6tz500589/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED6TZ500589"
-  },
-  "1GTPHAED4TZ500865": {
-    "vin": "1GTPHAED4TZ500865",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed4tz500865/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED4TZ500865"
-  },
-  "1GT4UPEY9TF416403": {
-    "vin": "1GT4UPEY9TF416403",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey9tf416403/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
-    "trim": "1GT4UPEY9TF416403"
-  },
-  "3GCUKFE85TG405218": {
-    "vin": "3GCUKFE85TG405218",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe85tg405218/",
+  "3GCUKFE83TG387270": {
+    "vin": "3GCUKFE83TG387270",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe83tg387270/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE85TG405218"
+    "trim": "3GCUKFE83TG387270"
   },
-  "1GTUUEE85TZ588740": {
-    "vin": "1GTUUEE85TZ588740",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4-four-wheel-drive-crew-cab-1gtuuee85tz588740/",
+  "1GTUUEE84TZ588762": {
+    "vin": "1GTUUEE84TZ588762",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4-four-wheel-drive-crew-cab-1gtuuee84tz588762/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 At4 Four Wheel Drive Crew Cab",
-    "trim": "1GTUUEE85TZ588740"
+    "trim": "1GTUUEE84TZ588762"
   },
-  "3GCUKFE8XTG408762": {
-    "vin": "3GCUKFE8XTG408762",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe8xtg408762/",
+  "3GCUKFE83TG399337": {
+    "vin": "3GCUKFE83TG399337",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe83tg399337/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE8XTG408762"
+    "trim": "3GCUKFE83TG399337"
   },
-  "3GCUKFE8XTG408535": {
-    "vin": "3GCUKFE8XTG408535",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe8xtg408535/",
+  "3GCUKFE82TG404091": {
+    "vin": "3GCUKFE82TG404091",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe82tg404091/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE8XTG408535"
+    "trim": "3GCUKFE82TG404091"
   },
-  "3GCUKFE82TG403166": {
-    "vin": "3GCUKFE82TG403166",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe82tg403166/",
+  "3GCUKFE8XTG408244": {
+    "vin": "3GCUKFE8XTG408244",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe8xtg408244/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE82TG403166"
+    "trim": "3GCUKFE8XTG408244"
+  },
+  "1GTPHAED9TZ513322": {
+    "vin": "1GTPHAED9TZ513322",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed9tz513322/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHAED9TZ513322"
+  },
+  "3GCUKFE80TG399473": {
+    "vin": "3GCUKFE80TG399473",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe80tg399473/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKFE80TG399473"
+  },
+  "3GCUKFE87TG408248": {
+    "vin": "3GCUKFE87TG408248",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe87tg408248/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKFE87TG408248"
   },
   "3GCUKFE88TG407724": {
     "vin": "3GCUKFE88TG407724",
@@ -983,21 +951,29 @@
     "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
     "trim": "3GCUKFE88TG407724"
   },
-  "1GT4UPEY1TF416329": {
-    "vin": "1GT4UPEY1TF416329",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey1tf416329/",
+  "1GT4UPEY4TF365232": {
+    "vin": "1GT4UPEY4TF365232",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey4tf365232/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
-    "trim": "1GT4UPEY1TF416329"
+    "trim": "1GT4UPEY4TF365232"
   },
-  "3GCUKFE8XTG408096": {
-    "vin": "3GCUKFE8XTG408096",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe8xtg408096/",
+  "1GT4UPEY9TF416403": {
+    "vin": "1GT4UPEY9TF416403",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey9tf416403/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
+    "trim": "1GT4UPEY9TF416403"
+  },
+  "3GCUKFE80TG408253": {
+    "vin": "3GCUKFE80TG408253",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe80tg408253/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE8XTG408096"
+    "trim": "3GCUKFE80TG408253"
   },
   "3GCUKFE85TG396696": {
     "vin": "3GCUKFE85TG396696",
@@ -1015,29 +991,37 @@
     "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
     "trim": "1GT4UPEY9TF416336"
   },
-  "3GCUKFE80TG408253": {
-    "vin": "3GCUKFE80TG408253",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe80tg408253/",
+  "3GCUKFE82TG403166": {
+    "vin": "3GCUKFE82TG403166",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe82tg403166/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFE80TG408253"
+    "trim": "3GCUKFE82TG403166"
   },
-  "1GT4UPEY4TF365232": {
-    "vin": "1GT4UPEY4TF365232",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey4tf365232/",
+  "1GTPHAED4TZ500865": {
+    "vin": "1GTPHAED4TZ500865",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed4tz500865/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHAED4TZ500865"
+  },
+  "1GTUUEE88TZ592541": {
+    "vin": "1GTUUEE88TZ592541",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4-four-wheel-drive-crew-cab-1gtuuee88tz592541/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 At4 Four Wheel Drive Crew Cab",
+    "trim": "1GTUUEE88TZ592541"
+  },
+  "1GT4UPEY1TF416329": {
+    "vin": "1GT4UPEY1TF416329",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey1tf416329/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
-    "trim": "1GT4UPEY4TF365232"
-  },
-  "1GT4UPEY7TF416478": {
-    "vin": "1GT4UPEY7TF416478",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey7tf416478/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
-    "trim": "1GT4UPEY7TF416478"
+    "trim": "1GT4UPEY1TF416329"
   },
   "1GT4UPEY9TF416448": {
     "vin": "1GT4UPEY9TF416448",
@@ -1047,14 +1031,6 @@
     "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
     "trim": "1GT4UPEY9TF416448"
   },
-  "1GTPHAED7TZ513108": {
-    "vin": "1GTPHAED7TZ513108",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed7tz513108/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED7TZ513108"
-  },
   "1GT4UPEY0TF378513": {
     "vin": "1GT4UPEY0TF378513",
     "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey0tf378513/",
@@ -1063,13 +1039,173 @@
     "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
     "trim": "1GT4UPEY0TF378513"
   },
-  "1GTUUEE88TZ592541": {
-    "vin": "1GTUUEE88TZ592541",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4-four-wheel-drive-crew-cab-1gtuuee88tz592541/",
+  "3GCUKFE85TG405218": {
+    "vin": "3GCUKFE85TG405218",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe85tg405218/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKFE85TG405218"
+  },
+  "1GTPHAED7TZ513108": {
+    "vin": "1GTPHAED7TZ513108",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed7tz513108/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHAED7TZ513108"
+  },
+  "1GTPHAED6TZ500589": {
+    "vin": "1GTPHAED6TZ500589",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed6tz500589/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHAED6TZ500589"
+  },
+  "1GTPHAED3TZ501165": {
+    "vin": "1GTPHAED3TZ501165",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed3tz501165/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHAED3TZ501165"
+  },
+  "3GCUKFE8XTG408096": {
+    "vin": "3GCUKFE8XTG408096",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe8xtg408096/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKFE8XTG408096"
+  },
+  "3GCUKFE8XTG408535": {
+    "vin": "3GCUKFE8XTG408535",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe8xtg408535/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKFE8XTG408535"
+  },
+  "1GTUUEE85TZ588740": {
+    "vin": "1GTUUEE85TZ588740",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-at4-four-wheel-drive-crew-cab-1gtuuee85tz588740/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 1500 At4 Four Wheel Drive Crew Cab",
-    "trim": "1GTUUEE88TZ592541"
+    "trim": "1GTUUEE85TZ588740"
+  },
+  "3GCUKFE8XTG408762": {
+    "vin": "3GCUKFE8XTG408762",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfe8xtg408762/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKFE8XTG408762"
+  },
+  "1GTPHAED2TZ513212": {
+    "vin": "1GTPHAED2TZ513212",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed2tz513212/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHAED2TZ513212"
+  },
+  "1GTPHAED3TZ513266": {
+    "vin": "1GTPHAED3TZ513266",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed3tz513266/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHAED3TZ513266"
+  },
+  "3GCPKWEK6TG512707": {
+    "vin": "3GCPKWEK6TG512707",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-3gcpkwek6tg512707/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
+    "trim": "3GCPKWEK6TG512707"
+  },
+  "1GT4UPEY2TF365102": {
+    "vin": "1GT4UPEY2TF365102",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey2tf365102/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
+    "trim": "1GT4UPEY2TF365102"
+  },
+  "1GCPABEK4TZ574540": {
+    "vin": "1GCPABEK4TZ574540",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-rear-wheel-drive-crew-cab-1gcpabek4tz574540/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Custom Rear Wheel Drive Crew Cab",
+    "trim": "1GCPABEK4TZ574540"
+  },
+  "1GTPHCED5TZ533482": {
+    "vin": "1GTPHCED5TZ533482",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-rear-wheel-drive-crew-cab-1gtphced5tz533482/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Elevation Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHCED5TZ533482"
+  },
+  "1GT4UPEYXTF297566": {
+    "vin": "1GT4UPEYXTF297566",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upeyxtf297566/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
+    "trim": "1GT4UPEYXTF297566"
+  },
+  "1GT4UPEY3TF306964": {
+    "vin": "1GT4UPEY3TF306964",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey3tf306964/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
+    "trim": "1GT4UPEY3TF306964"
+  },
+  "3GCPKWEK6TG341523": {
+    "vin": "3GCPKWEK6TG341523",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-3gcpkwek6tg341523/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
+    "trim": "3GCPKWEK6TG341523"
+  },
+  "1GT4UPEY1TF346038": {
+    "vin": "1GT4UPEY1TF346038",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey1tf346038/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
+    "trim": "1GT4UPEY1TF346038"
+  },
+  "1GT4UPEY3TF346557": {
+    "vin": "1GT4UPEY3TF346557",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey3tf346557/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
+    "trim": "1GT4UPEY3TF346557"
+  },
+  "3GTUUGEL7TG475596": {
+    "vin": "3GTUUGEL7TG475596",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel7tg475596/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
+    "trim": "3GTUUGEL7TG475596"
+  },
+  "1GCPABEK6TZ574796": {
+    "vin": "1GCPABEK6TZ574796",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-rear-wheel-drive-crew-cab-1gcpabek6tz574796/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Custom Rear Wheel Drive Crew Cab",
+    "trim": "1GCPABEK6TZ574796"
   },
   "1GT4UPEY2TF365200": {
     "vin": "1GT4UPEY2TF365200",
@@ -1087,22 +1223,6 @@
     "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
     "trim": "1GTPHAED5TZ513334"
   },
-  "1GT4UPEY1TF346038": {
-    "vin": "1GT4UPEY1TF346038",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey1tf346038/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
-    "trim": "1GT4UPEY1TF346038"
-  },
-  "1GTPHCED5TZ533482": {
-    "vin": "1GTPHCED5TZ533482",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-elevation-rear-wheel-drive-crew-cab-1gtphced5tz533482/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Elevation Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHCED5TZ533482"
-  },
   "1GCPABEK0TZ430614": {
     "vin": "1GCPABEK0TZ430614",
     "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-rear-wheel-drive-crew-cab-1gcpabek0tz430614/",
@@ -1110,86 +1230,6 @@
     "make": "Chevrolet",
     "model": "Silverado 1500 Custom Rear Wheel Drive Crew Cab",
     "trim": "1GCPABEK0TZ430614"
-  },
-  "1GCPABEK7TZ429072": {
-    "vin": "1GCPABEK7TZ429072",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-rear-wheel-drive-crew-cab-1gcpabek7tz429072/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Custom Rear Wheel Drive Crew Cab",
-    "trim": "1GCPABEK7TZ429072"
-  },
-  "1GT4UPEYXTF297566": {
-    "vin": "1GT4UPEYXTF297566",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upeyxtf297566/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
-    "trim": "1GT4UPEYXTF297566"
-  },
-  "1GCPABEK4TZ574540": {
-    "vin": "1GCPABEK4TZ574540",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-rear-wheel-drive-crew-cab-1gcpabek4tz574540/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Custom Rear Wheel Drive Crew Cab",
-    "trim": "1GCPABEK4TZ574540"
-  },
-  "3GCPKWEK6TG341523": {
-    "vin": "3GCPKWEK6TG341523",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-3gcpkwek6tg341523/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
-    "trim": "3GCPKWEK6TG341523"
-  },
-  "1GT4UPEY1TF365043": {
-    "vin": "1GT4UPEY1TF365043",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey1tf365043/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
-    "trim": "1GT4UPEY1TF365043"
-  },
-  "1GTPHAED3TZ513266": {
-    "vin": "1GTPHAED3TZ513266",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed3tz513266/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED3TZ513266"
-  },
-  "1GTPHAED2TZ513212": {
-    "vin": "1GTPHAED2TZ513212",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed2tz513212/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED2TZ513212"
-  },
-  "3GTUUGEL7TG475596": {
-    "vin": "3GTUUGEL7TG475596",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-denali-four-wheel-drive-crew-cab-3gtuugel7tg475596/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Denali Four Wheel Drive Crew Cab",
-    "trim": "3GTUUGEL7TG475596"
-  },
-  "1GTPHAED4TZ513373": {
-    "vin": "1GTPHAED4TZ513373",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed4tz513373/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
-    "trim": "1GTPHAED4TZ513373"
-  },
-  "3GCPKWEK6TG512707": {
-    "vin": "3GCPKWEK6TG512707",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-3gcpkwek6tg512707/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
-    "trim": "3GCPKWEK6TG512707"
   },
   "1GT4UPEY5TF264779": {
     "vin": "1GT4UPEY5TF264779",
@@ -1199,69 +1239,69 @@
     "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
     "trim": "1GT4UPEY5TF264779"
   },
-  "1GT4UPEY3TF346557": {
-    "vin": "1GT4UPEY3TF346557",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey3tf346557/",
+  "1GT4UPEY1TF365043": {
+    "vin": "1GT4UPEY1TF365043",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey1tf365043/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
-    "trim": "1GT4UPEY3TF346557"
+    "trim": "1GT4UPEY1TF365043"
   },
-  "3GCPKCEK2TG494933": {
-    "vin": "3GCPKCEK2TG494933",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcpkcek2tg494933/",
+  "1GTPHAED4TZ513373": {
+    "vin": "1GTPHAED4TZ513373",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-1500-pro-rear-wheel-drive-crew-cab-1gtphaed4tz513373/",
     "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCPKCEK2TG494933"
+    "make": "Gmc",
+    "model": "Sierra 1500 Pro Rear Wheel Drive Crew Cab",
+    "trim": "1GTPHAED4TZ513373"
   },
-  "1GT4UPEY2TF365102": {
-    "vin": "1GT4UPEY2TF365102",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey2tf365102/",
+  "1GT4UPEY7TF416478": {
+    "vin": "1GT4UPEY7TF416478",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey7tf416478/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
-    "trim": "1GT4UPEY2TF365102"
+    "trim": "1GT4UPEY7TF416478"
   },
-  "1GT4UPEY3TF306964": {
-    "vin": "1GT4UPEY3TF306964",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4-four-wheel-drive-crew-cab-1gt4upey3tf306964/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd At4 Four Wheel Drive Crew Cab",
-    "trim": "1GT4UPEY3TF306964"
-  },
-  "3GCPKCEK4TG494559": {
-    "vin": "3GCPKCEK4TG494559",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcpkcek4tg494559/",
+  "3GCPKWEK7TG513283": {
+    "vin": "3GCPKWEK7TG513283",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-3gcpkwek7tg513283/",
     "year": "2026",
     "make": "Chevrolet",
-    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCPKCEK4TG494559"
+    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
+    "trim": "3GCPKWEK7TG513283"
   },
-  "3GCPKCEK1TG428115": {
-    "vin": "3GCPKCEK1TG428115",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcpkcek1tg428115/",
+  "3GCUKFEL1TG372657": {
+    "vin": "3GCUKFEL1TG372657",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfel1tg372657/",
     "year": "2026",
     "make": "Chevrolet",
-    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCPKCEK1TG428115"
+    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKFEL1TG372657"
   },
-  "1GC4KNEY2TF445820": {
-    "vin": "1GC4KNEY2TF445820",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney2tf445820/",
+  "1GCPABEK7TZ429072": {
+    "vin": "1GCPABEK7TZ429072",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-rear-wheel-drive-crew-cab-1gcpabek7tz429072/",
     "year": "2026",
     "make": "Chevrolet",
-    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
-    "trim": "1GC4KNEY2TF445820"
+    "model": "Silverado 1500 Custom Rear Wheel Drive Crew Cab",
+    "trim": "1GCPABEK7TZ429072"
   },
-  "3GCPKCEK7TG495110": {
-    "vin": "3GCPKCEK7TG495110",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcpkcek7tg495110/",
+  "1GCPADED7TZ587277": {
+    "vin": "1GCPADED7TZ587277",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-1gcpaded7tz587277/",
     "year": "2026",
     "make": "Chevrolet",
-    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCPKCEK7TG495110"
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "1GCPADED7TZ587277"
+  },
+  "2GCUKEED0T1261366": {
+    "vin": "2GCUKEED0T1261366",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-2gcukeed0t1261366/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
+    "trim": "2GCUKEED0T1261366"
   },
   "1GCUKEEL1TZ454558": {
     "vin": "1GCUKEEL1TZ454558",
@@ -1279,61 +1319,13 @@
     "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
     "trim": "1GCPADED9TZ587765"
   },
-  "3GCUKFEL7TG396509": {
-    "vin": "3GCUKFEL7TG396509",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfel7tg396509/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFEL7TG396509"
-  },
-  "1GCPADED7TZ585948": {
-    "vin": "1GCPADED7TZ585948",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-1gcpaded7tz585948/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "1GCPADED7TZ585948"
-  },
-  "1GCPADED9TZ585675": {
-    "vin": "1GCPADED9TZ585675",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-1gcpaded9tz585675/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "1GCPADED9TZ585675"
-  },
-  "1GC4KNEY5TF445813": {
-    "vin": "1GC4KNEY5TF445813",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney5tf445813/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
-    "trim": "1GC4KNEY5TF445813"
-  },
-  "3GCPKCEK5TG428621": {
-    "vin": "3GCPKCEK5TG428621",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcpkcek5tg428621/",
+  "3GCPKCEK2TG494933": {
+    "vin": "3GCPKCEK2TG494933",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcpkcek2tg494933/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCPKCEK5TG428621"
-  },
-  "3GCPKWEK7TG513283": {
-    "vin": "3GCPKWEK7TG513283",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-3gcpkwek7tg513283/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
-    "trim": "3GCPKWEK7TG513283"
-  },
-  "2GCUKEED9T1261401": {
-    "vin": "2GCUKEED9T1261401",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-2gcukeed9t1261401/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
-    "trim": "2GCUKEED9T1261401"
+    "trim": "3GCPKCEK2TG494933"
   },
   "1GCPKKEK4TZ473477": {
     "vin": "1GCPKKEK4TZ473477",
@@ -1343,6 +1335,46 @@
     "model": "Silverado 1500 Lt 2fl Four Wheel Drive Crew Cab",
     "trim": "1GCPKKEK4TZ473477"
   },
+  "3GCUKFEL7TG396509": {
+    "vin": "3GCUKFEL7TG396509",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfel7tg396509/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCUKFEL7TG396509"
+  },
+  "1GC4KNEY2TF445820": {
+    "vin": "1GC4KNEY2TF445820",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney2tf445820/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
+    "trim": "1GC4KNEY2TF445820"
+  },
+  "1GCPADED7TZ585948": {
+    "vin": "1GCPADED7TZ585948",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-1gcpaded7tz585948/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "1GCPADED7TZ585948"
+  },
+  "3GCPKCEK4TG494559": {
+    "vin": "3GCPKCEK4TG494559",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcpkcek4tg494559/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCPKCEK4TG494559"
+  },
+  "1GCPADED9TZ585675": {
+    "vin": "1GCPADED9TZ585675",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-1gcpaded9tz585675/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
+    "trim": "1GCPADED9TZ585675"
+  },
   "1GCPABEK2TZ527491": {
     "vin": "1GCPABEK2TZ527491",
     "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-rear-wheel-drive-crew-cab-1gcpabek2tz527491/",
@@ -1351,21 +1383,21 @@
     "model": "Silverado 1500 Custom Rear Wheel Drive Crew Cab",
     "trim": "1GCPABEK2TZ527491"
   },
-  "3GCUKFEL1TG372657": {
-    "vin": "3GCUKFEL1TG372657",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-lt-trail-boss-four-wheel-drive-crew-cab-3gcukfel1tg372657/",
+  "2GCUKEED9T1261401": {
+    "vin": "2GCUKEED9T1261401",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-2gcukeed9t1261401/",
     "year": "2026",
     "make": "Chevrolet",
-    "model": "Silverado 1500 Lt Trail Boss Four Wheel Drive Crew Cab",
-    "trim": "3GCUKFEL1TG372657"
+    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
+    "trim": "2GCUKEED9T1261401"
   },
-  "1GCPADED7TZ587277": {
-    "vin": "1GCPADED7TZ587277",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-rear-wheel-drive-crew-cab-1gcpaded7tz587277/",
+  "3GCPKCEK5TG428621": {
+    "vin": "3GCPKCEK5TG428621",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-custom-trail-boss-four-wheel-drive-crew-cab-3gcpkcek5tg428621/",
     "year": "2026",
     "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Rear Wheel Drive Crew Cab",
-    "trim": "1GCPADED7TZ587277"
+    "model": "Silverado 1500 Custom Trail Boss Four Wheel Drive Crew Cab",
+    "trim": "3GCPKCEK5TG428621"
   },
   "1GC4KNEY6TF445805": {
     "vin": "1GC4KNEY6TF445805",
@@ -1375,133 +1407,21 @@
     "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
     "trim": "1GC4KNEY6TF445805"
   },
-  "2GCUKEED0T1261366": {
-    "vin": "2GCUKEED0T1261366",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-1500-rst-four-wheel-drive-crew-cab-2gcukeed0t1261366/",
+  "1GT4UXEY2TF420275": {
+    "vin": "1GT4UXEY2TF420275",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey2tf420275/",
     "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 1500 Rst Four Wheel Drive Crew Cab",
-    "trim": "2GCUKEED0T1261366"
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
+    "trim": "1GT4UXEY2TF420275"
   },
-  "1GC4KNEY4TF445902": {
-    "vin": "1GC4KNEY4TF445902",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney4tf445902/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
-    "trim": "1GC4KNEY4TF445902"
-  },
-  "1GC4KNEY7TF445862": {
-    "vin": "1GC4KNEY7TF445862",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney7tf445862/",
+  "1GC4KNEY5TF445813": {
+    "vin": "1GC4KNEY5TF445813",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney5tf445813/",
     "year": "2026",
     "make": "Chevrolet",
     "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
-    "trim": "1GC4KNEY7TF445862"
-  },
-  "5GAERAKSXTJ357492": {
-    "vin": "5GAERAKSXTJ357492",
-    "url": "https://www.markchristopher.com/inventory/new-2026-buick-enclave-preferred-front-wheel-drive-suv-5gaeraksxtj357492/",
-    "year": "2026",
-    "make": "Buick",
-    "model": "Enclave Preferred Front Wheel Drive Suv",
-    "trim": "5GAERAKSXTJ357492"
-  },
-  "5GAERAKS2TJ358622": {
-    "vin": "5GAERAKS2TJ358622",
-    "url": "https://www.markchristopher.com/inventory/new-2026-buick-enclave-preferred-front-wheel-drive-suv-5gaeraks2tj358622/",
-    "year": "2026",
-    "make": "Buick",
-    "model": "Enclave Preferred Front Wheel Drive Suv",
-    "trim": "5GAERAKS2TJ358622"
-  },
-  "1GT4UXEY9TF428695": {
-    "vin": "1GT4UXEY9TF428695",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey9tf428695/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
-    "trim": "1GT4UXEY9TF428695"
-  },
-  "1GT4UXEY4TF394259": {
-    "vin": "1GT4UXEY4TF394259",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey4tf394259/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
-    "trim": "1GT4UXEY4TF394259"
-  },
-  "1GT4UXEY7TF420093": {
-    "vin": "1GT4UXEY7TF420093",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey7tf420093/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
-    "trim": "1GT4UXEY7TF420093"
-  },
-  "1GT4UZEYXTF425686": {
-    "vin": "1GT4UZEYXTF425686",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4x-four-wheel-drive-crew-cab-1gt4uzeyxtf425686/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd At4x Four Wheel Drive Crew Cab",
-    "trim": "1GT4UZEYXTF425686"
-  },
-  "1GT4UXEY5TF428449": {
-    "vin": "1GT4UXEY5TF428449",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey5tf428449/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
-    "trim": "1GT4UXEY5TF428449"
-  },
-  "1GT4UXEY9TF428356": {
-    "vin": "1GT4UXEY9TF428356",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey9tf428356/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
-    "trim": "1GT4UXEY9TF428356"
-  },
-  "1GT4UXEY8TF418000": {
-    "vin": "1GT4UXEY8TF418000",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey8tf418000/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
-    "trim": "1GT4UXEY8TF418000"
-  },
-  "1GT4UXEY8TF428591": {
-    "vin": "1GT4UXEY8TF428591",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey8tf428591/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
-    "trim": "1GT4UXEY8TF428591"
-  },
-  "1GT4UXEY2TF428473": {
-    "vin": "1GT4UXEY2TF428473",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey2tf428473/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
-    "trim": "1GT4UXEY2TF428473"
-  },
-  "1GC4KNEY7TF428351": {
-    "vin": "1GC4KNEY7TF428351",
-    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney7tf428351/",
-    "year": "2026",
-    "make": "Chevrolet",
-    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
-    "trim": "1GC4KNEY7TF428351"
-  },
-  "5GAERAKS6TJ382485": {
-    "vin": "5GAERAKS6TJ382485",
-    "url": "https://www.markchristopher.com/inventory/new-2026-buick-enclave-preferred-front-wheel-drive-suv-5gaeraks6tj382485/",
-    "year": "2026",
-    "make": "Buick",
-    "model": "Enclave Preferred Front Wheel Drive Suv",
-    "trim": "5GAERAKS6TJ382485"
+    "trim": "1GC4KNEY5TF445813"
   },
   "1GT4UREY1TF202274": {
     "vin": "1GT4UREY1TF202274",
@@ -1511,21 +1431,13 @@
     "model": "Sierra 2500 Hd Denali Four Wheel Drive Crew Cab",
     "trim": "1GT4UREY1TF202274"
   },
-  "1GT4UXEY8TF419910": {
-    "vin": "1GT4UXEY8TF419910",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey8tf419910/",
+  "1GT4UXEY5TF428449": {
+    "vin": "1GT4UXEY5TF428449",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey5tf428449/",
     "year": "2026",
     "make": "Gmc",
     "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
-    "trim": "1GT4UXEY8TF419910"
-  },
-  "1GT4UYEYXTF422118": {
-    "vin": "1GT4UYEYXTF422118",
-    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-3500-hd-denali-ultimate-drw-four-wheel-drive-crew-cab-1gt4uyeyxtf422118/",
-    "year": "2026",
-    "make": "Gmc",
-    "model": "Sierra 3500 Hd Denali Ultimate Drw Four Wheel Drive Crew Cab",
-    "trim": "1GT4UYEYXTF422118"
+    "trim": "1GT4UXEY5TF428449"
   },
   "1GT4UXEY3TF418955": {
     "vin": "1GT4UXEY3TF418955",
@@ -1535,6 +1447,54 @@
     "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
     "trim": "1GT4UXEY3TF418955"
   },
+  "1GC4KNEY7TF428351": {
+    "vin": "1GC4KNEY7TF428351",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney7tf428351/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
+    "trim": "1GC4KNEY7TF428351"
+  },
+  "1GT4UXEY2TF428473": {
+    "vin": "1GT4UXEY2TF428473",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey2tf428473/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
+    "trim": "1GT4UXEY2TF428473"
+  },
+  "1GT4UXEY9TF428695": {
+    "vin": "1GT4UXEY9TF428695",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey9tf428695/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
+    "trim": "1GT4UXEY9TF428695"
+  },
+  "1GT4UXEY7TF428436": {
+    "vin": "1GT4UXEY7TF428436",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey7tf428436/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
+    "trim": "1GT4UXEY7TF428436"
+  },
+  "1GC4KNEY7TF445862": {
+    "vin": "1GC4KNEY7TF445862",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney7tf445862/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
+    "trim": "1GC4KNEY7TF445862"
+  },
+  "1GT4UXEY4TF394259": {
+    "vin": "1GT4UXEY4TF394259",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey4tf394259/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
+    "trim": "1GT4UXEY4TF394259"
+  },
   "5GAERAKS6TJ381966": {
     "vin": "5GAERAKS6TJ381966",
     "url": "https://www.markchristopher.com/inventory/new-2026-buick-enclave-preferred-front-wheel-drive-suv-5gaeraks6tj381966/",
@@ -1542,5 +1502,69 @@
     "make": "Buick",
     "model": "Enclave Preferred Front Wheel Drive Suv",
     "trim": "5GAERAKS6TJ381966"
+  },
+  "5GAERAKS6TJ382485": {
+    "vin": "5GAERAKS6TJ382485",
+    "url": "https://www.markchristopher.com/inventory/new-2026-buick-enclave-preferred-front-wheel-drive-suv-5gaeraks6tj382485/",
+    "year": "2026",
+    "make": "Buick",
+    "model": "Enclave Preferred Front Wheel Drive Suv",
+    "trim": "5GAERAKS6TJ382485"
+  },
+  "1GC4KNEY4TF445902": {
+    "vin": "1GC4KNEY4TF445902",
+    "url": "https://www.markchristopher.com/inventory/new-2026-chevrolet-silverado-2500-hd-lt-four-wheel-drive-crew-cab-1gc4kney4tf445902/",
+    "year": "2026",
+    "make": "Chevrolet",
+    "model": "Silverado 2500 Hd Lt Four Wheel Drive Crew Cab",
+    "trim": "1GC4KNEY4TF445902"
+  },
+  "1GT4UXEY6TF418870": {
+    "vin": "1GT4UXEY6TF418870",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey6tf418870/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
+    "trim": "1GT4UXEY6TF418870"
+  },
+  "1GT4UXEY8TF418000": {
+    "vin": "1GT4UXEY8TF418000",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey8tf418000/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
+    "trim": "1GT4UXEY8TF418000"
+  },
+  "5GAERAKSXTJ357492": {
+    "vin": "5GAERAKSXTJ357492",
+    "url": "https://www.markchristopher.com/inventory/new-2026-buick-enclave-preferred-front-wheel-drive-suv-5gaeraksxtj357492/",
+    "year": "2026",
+    "make": "Buick",
+    "model": "Enclave Preferred Front Wheel Drive Suv",
+    "trim": "5GAERAKSXTJ357492"
+  },
+  "1GT4UXEY8TF419910": {
+    "vin": "1GT4UXEY8TF419910",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey8tf419910/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
+    "trim": "1GT4UXEY8TF419910"
+  },
+  "1GT4UXEY1TF428531": {
+    "vin": "1GT4UXEY1TF428531",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-denali-ultimate-four-wheel-drive-crew-cab-1gt4uxey1tf428531/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd Denali Ultimate Four Wheel Drive Crew Cab",
+    "trim": "1GT4UXEY1TF428531"
+  },
+  "1GT4UZEYXTF425686": {
+    "vin": "1GT4UZEYXTF425686",
+    "url": "https://www.markchristopher.com/inventory/new-2026-gmc-sierra-2500-hd-at4x-four-wheel-drive-crew-cab-1gt4uzeyxtf425686/",
+    "year": "2026",
+    "make": "Gmc",
+    "model": "Sierra 2500 Hd At4x Four Wheel Drive Crew Cab",
+    "trim": "1GT4UZEYXTF425686"
   }
 }
